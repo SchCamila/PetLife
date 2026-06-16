@@ -1,0 +1,510 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #dff5e1 ; /* cor igual à navbar */
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* CONTAINER PRINCIPAL */
+
+.page-container,
+.app-container {
+  background: #faf9f6;
+  min-height: 100vh;
+  padding: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* NAVBAR */
+.custom-navbar {
+  max-width: 1400px; /* mesma largura do app-container */
+  margin: 0 auto; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #faf9f6;
+  border-bottom: 3px solid #dff5e1;
+  padding: 15px 40px;
+  border-radius: 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #2f4f3a !important;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 35px;
+  font-weight: 750;
+  color: #2f4f3a;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* LINKS DO MENU */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: #2f4f3a !important;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #5faf6b !important;
+}
+
+/* CARROSSEL */
+.carousel-custom {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+  border-radius: 0;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  margin-bottom: 30px; /* espaço entre o carrossel e o título */
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0;
+}
+
+/* LEGENDA */
+.carousel-caption-custom {
+  position: absolute;
+  left: 40px;
+  bottom: 40px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 300px;
+}
+
+.carousel-caption-custom h1 {
+  color: #2f4f3a;
+  font-size: 28px;
+  margin: 0;
+}
+
+/* BOTÕES LATERAIS */
+.carousel-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 28px;
+  color: white; /* seta branca */
+  background: transparent; /* remove quadrado branco */
+  transition: 0.3s;
+  z-index: 10;
+}
+
+.carousel-button:hover {
+  background: rgba(255, 255, 255, 0.2); /* leve destaque ao passar o mouse */
+}
+
+.left { left: 20px; }
+.right { right: 20px; }
+
+/* BOLINHAS */
+.carousel-indicators {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  z-index: 20;
+}
+
+.carousel-indicators span {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #d9d9d9;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.carousel-indicators span.active {
+  background: #5faf6b;
+}
+
+/* SERVICES */
+.services-section {
+  margin-bottom: 60px;
+}
+
+.services-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #2f4f3a;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.service-card {
+  text-decoration: none;
+  background: white;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.service-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #2f4f3a;
+  margin-bottom: 10px;
+}
+
+.service-card p { color: #666; }
+
+/* SOBRE */
+.about-section {
+  text-align: center;
+  padding: 30px 0;
+}
+
+.about-section h2 {
+  color: #2f4f3a;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.8;
+  color: #555;
+}
+
+/* PÁGINAS */
+.page-container {
+  padding: 20px;
+}
+
+.page-container h1 {
+  text-align: center;
+  color: #2f4f3a;
+  margin-bottom: 30px;
+}
+
+/* BLOCO DE IMAGEM E MÉDICO RESPONSÁVEL */
+.contact-box {
+  max-width: 500px;
+  margin: auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  margin-bottom: 40px;
+}
+
+.contact-box img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.contact-box p {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #2f4f3a;
+}
+
+/* FORMULÁRIOS */
+.pet-form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.pet-form input,
+.pet-form select,
+.pet-form textarea {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d6d6d6;
+  border-radius: 10px;
+  font-size: 16px;
+  background: white;
+  font-family: inherit;
+  outline: none;
+}
+
+.pet-form input:focus,
+.pet-form select:focus,
+.pet-form textarea:focus {
+  border-color: #5faf6b;
+  box-shadow: 0 0 0 3px rgba(95, 175, 107, 0.15);
+}
+
+.pet-form textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.pet-form button {
+  background: #5faf6b;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.pet-form button:hover {
+  background: #4d9d59;
+}
+
+/* INFO SECTION */
+.info-section {
+  margin-top: 50px;
+  border-radius: 20px;
+  padding: 50px 80px;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.info-card {
+  width: 45%;
+  background: #ddeedf;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.info-card h3 {
+  color: #2f4f3a;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.info-card p {
+  color: #2f4f3a;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* BOTÃO VOLTAR E MENSAGEM DE SUCESSO */
+.back-button {
+  position: fixed;
+  top: 110px; /* antes era 25px */
+  left: 90px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 36px;
+  color: #2f4f3a;
+  transition: transform 0.2s ease;
+  z-index: 1000;
+}
+
+.back-button:hover {
+  transform: scale(1.1);
+}
+
+
+.back-button img {
+  width: 40px;
+  height: 40px;
+  transition:transform 0.2s ease;
+}
+
+.sucesso-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px;
+}
+
+.selo {
+  width: 100px;
+  height: 100px;
+  margin-bottom: 25px;
+}
+
+.mensagem-sucesso {
+  font-size: 22px;
+  font-weight: bold;
+  color: #2f4f3a;
+  text-align: center;
+}
+
+/* RESPONSIVO */
+@media (max-width: 768px) {
+  .carousel-custom { height: 280px; }
+
+  .carousel-caption-custom {
+    left: 15px;
+    right: 15px;
+    bottom: 15px;
+    max-width: none;
+    
+  }
+
+  .carousel-caption-custom h1 { font-size: 24px; }
+
+  body { padding: 5px; }
+  .app-container { padding: 15px; }
+
+  .info-section {
+    flex-direction: column;
+    padding: 30px;
+  }
+
+  .info-card { width: 100%; }
+  .info-card h3 { font-size: 24px; }
+  .info-card p { font-size: 16px; }
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 60px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 35px;
+  font-weight: 750;
+  color: #2f4f3a;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* chatbox */
+.chat-toggle {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 65px;
+  height: 65px;
+  border: none;
+  border-radius: 50%;
+  background: #5faf6b;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 9999;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.chatbox {
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  width: 340px;
+  height: 500px;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  z-index: 9999;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.chat-header {
+  background: #5faf6b;
+  color: white;
+  padding: 15px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.chat-messages {
+  height: 350px;
+  overflow-y: auto;
+  padding: 15px;
+}
+
+.chat-message {
+  margin-bottom: 12px;
+}
+
+.chat-message p {
+  margin-top: 4px;
+}
+
+.chat-input-area {
+  display: flex;
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+
+.chat-input-area input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.chat-input-area button {
+  margin-left: 8px;
+  background: #5faf6b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 15px;
+  cursor: pointer;
+}

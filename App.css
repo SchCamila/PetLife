@@ -1,0 +1,151 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ddeedf;
+}
+
+.app-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  background: #faf9f6;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2f4f3a;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2f4f3a;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40px;
+  gap: 30px;
+}
+
+.hero-content {
+  flex: 1;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  color: #2f4f3a;
+}
+
+.hero-content button {
+  background: #5faf6b;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.hero-image {
+  flex: 1;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+.services {
+  margin-top: 60px;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.service-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.cta {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.hero {
+  height: 500px;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+
+  background-image: url("https://images.unsplash.com/photo-1517849845537-4d257902454a");
+
+  background-size: cover;
+  background-position: center;
+
+  margin-top: 20px;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  padding: 60px;
+  max-width: 550px;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.hero-content button {
+  background: #5faf6b;
+
+  color: white;
+
+  border: none;
+
+  padding: 14px 30px;
+
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  font-size: 16px;
+}
